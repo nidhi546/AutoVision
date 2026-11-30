@@ -35,6 +35,7 @@
     "plugins": [
       "expo-router",
       "./plugins/withOrtVersionPin",
+      "./plugins/withAndroid16kPageSize",
       [
         "expo-splash-screen",
         {
